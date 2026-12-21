@@ -117,6 +117,7 @@ const PAYMENT_LABELS: Record<string, string> = {
   efectivo:      "Efectivo",
   tarjeta:       "Tarjeta",
   transferencia: "Transferencia",
+  addi:          "Addi",
   credito:       "Crédito",
 }
 

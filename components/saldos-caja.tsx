@@ -130,7 +130,7 @@ export function SaldosCaja({ companyId }: { companyId: string }) {
         .filter(v => v.payment_method === "efectivo")
         .reduce((s, v) => s + Number(v.total || 0), 0)
       const ventasBanco = (ventas ?? [])
-        .filter(v => v.payment_method === "transferencia" || v.payment_method === "tarjeta")
+        .filter(v => ["transferencia", "tarjeta", "addi"].includes(v.payment_method))
         .reduce((s, v) => s + Number(v.total || 0), 0)
 
       const sumBolsa = (rows: any[] | null, campo: string, bolsa: string) =>

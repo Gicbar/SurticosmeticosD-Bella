@@ -330,12 +330,12 @@ export function CierreDashboard({ companyId }: { companyId: string }) {
 
     setUserId(uData?.user?.id ?? null)
 
-    // Ventas: 'efectivo' → negocio · 'transferencia'/'tarjeta' → banco
+    // Ventas: 'efectivo' → negocio · 'transferencia'/'tarjeta'/'addi' → banco
     const vEf = (ventasContado ?? [])
       .filter(v => v.payment_method === "efectivo")
       .reduce((s, v) => s + Number(v.total || 0), 0)
     const vBanco = (ventasContado ?? [])
-      .filter(v => v.payment_method === "transferencia" || v.payment_method === "tarjeta")
+      .filter(v => ["transferencia", "tarjeta", "addi"].includes(v.payment_method))
       .reduce((s, v) => s + Number(v.total || 0), 0)
     setContadoEf(vEf)
     setContadoBanco(vBanco)

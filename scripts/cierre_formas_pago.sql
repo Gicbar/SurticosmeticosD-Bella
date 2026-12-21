@@ -9,7 +9,7 @@
 --
 -- Regla de agrupación (dónde cae el dinero):
 --   • Ventas    → sales.payment_method:  'efectivo' = negocio;
---                 'transferencia' y 'tarjeta' = banco.
+--                 'transferencia', 'tarjeta' y 'addi' = banco.
 --   • Abonos    → debt_payments.forma_pago  ('efectivo' | 'banco')
 --   • Gastos    → expenses.forma_pago       ('efectivo' | 'banco')
 --   • Ajustes   → movimientos_caja.forma_pago ('efectivo' | 'banco')

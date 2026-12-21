@@ -131,7 +131,7 @@ const fmtDate = (iso: string) =>
 
 function PayIcon({ method }: { method: string }) {
   const m = (method ?? "").toLowerCase()
-  if (m === "tarjeta")       return <CreditCard />
+  if (m === "tarjeta" || m === "addi") return <CreditCard />
   if (m === "transferencia") return <ArrowLeftRight />
   if (m === "credito")       return <Receipt />
   return <Banknote />   // efectivo por defecto

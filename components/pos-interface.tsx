@@ -178,7 +178,7 @@ const POS_CSS = `
   .pos-select-option:hover { background: var(--pos-p10); }
   .pos-select-empty { padding: 16px 14px; font-size: 12px; color: var(--pos-muted); text-align: center; }
 
-  .pos-payment-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .pos-payment-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
   .pos-canal-grid { display: flex; flex-wrap: wrap; gap: 6px; }
   .pos-canal-btn {
     padding: 7px 11px; border: 1px solid var(--pos-border, rgba(26,26,24,.12)); background: transparent;
@@ -810,6 +810,7 @@ export function POSInterface({ companyId }: POSInterfaceProps) {
     { key: "efectivo",      label: "Efectivo",      icon: <Receipt size={16} /> },
     { key: "tarjeta",       label: "Tarjeta",        icon: <CreditCard size={16} /> },
     { key: "transferencia", label: "Transferencia",  icon: <Receipt size={16} /> },
+    { key: "addi",          label: "Addi",           icon: <CreditCard size={16} /> },
   ]
 
   return (
